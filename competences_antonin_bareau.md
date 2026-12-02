@@ -16,7 +16,7 @@ Je travaille avec les outils d'IA générative non pas comme un utilisateur enth
 
 ## Création de supports pédagogiques numériques
 
-Un bon support pédagogique ne se voit pas — il s'efface derrière l'apprentissage qu'il rend possible. Je conçois des ressources interactives (vidéos, capsules, exercices gamifiés) pensées pour l'engagement cognitif réel, pas pour l'effet visuel. Chaque choix de format répond à une intention d'apprentissage.
+Un bon support pédagogique ne se voit pas — il s'efface derrière l'apprentissage qu'il rend possible. Je conçois des ressources interactives (vidéos, capsules, exercices gamifiés) pensées pour l'engagement cognitif réel, pas pour l'effet visuel. Chaque choix de format répond à une intention d'apprentissage. C'est dans cet esprit que je suis ambassadeur BookWidgets et formateur Canva pour l'enseignement : j'aide les enseignant(e)s à mettre ces outils au service de leurs intentions, et non l'inverse.
 
 ---
 
