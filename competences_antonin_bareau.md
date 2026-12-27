@@ -50,4 +50,4 @@ Je gère l'environnement numérique de travail de l'établissement dans sa globa
 
 ---
 
-*Antonin Bareau · a.bareau@crbtp.be · +32 475 86 01 57 · Bruxelles*
+*Antonin Bareau · contact@antoninbareau.eu · +32 475 86 01 57 · Bruxelles*
